@@ -1,0 +1,16 @@
+-r requirements.txt
+scikit-learn
+xgboost
+lightgbm
+optuna
+torch
+hmmlearn
+catboost
+scipy
+numba
+matplotlib
+pillow
+mistune
+requests
+psutil
+joblib
